@@ -2,8 +2,7 @@ import sys
 import threading
 import time
  
-sys.setswitchinterval(1e-5)
- 
+
 T = 8          
 M = 200000     
  

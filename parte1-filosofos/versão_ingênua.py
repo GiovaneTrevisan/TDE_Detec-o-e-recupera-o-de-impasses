@@ -13,10 +13,12 @@ def filosofo(i):
 
         print(f"Filósofo {i}: com fome")
         garfos[esq].acquire()      
-        time.sleep(0.1)           
+        time.sleep(0.1)
+        garfos[dir].acquire() 
 
         print(f"Filósofo {i}: comendo")
         time.sleep(0.1)
+
         garfos[dir].release()
         garfos[esq].release()
 
@@ -26,4 +28,4 @@ for i in range(N):
     t.start()
 
 time.sleep(5)
-print("Fim (se ninguém comeu, houve deadlock).")
+print("Fim se ninguém comeu, houve deadlock).")
